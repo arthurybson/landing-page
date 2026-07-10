@@ -20,17 +20,52 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Arthur Ybson | Assessoria Jurídica Estratégica",
-  description: "Assessoria jurídica estratégica com foco em segurança e resultado. Atendimento humanizado, transparência e atuação técnica para proteger seus interesses.",
-  keywords: ["advocacia", "advogado", "direito", "jurídico", "Mossoró", "RN", "assessoria jurídica"],
-  authors: [{ name: "Arthur Ybson" }],
-  openGraph: {
-    title: "Arthur Ybson",
-    description: "Assessoria jurídica estratégica com foco em segurança e resultado",
-    type: "website",
-    locale: "pt_BR",
+  metadataBase: new URL("https://arthurybson.adv.br"),
+  title: {
+    default: "Arthur Ybson | Assessoria Jurídica Estratégica",
+    template: "%s | Arthur Ybson Advocacia",
   },
-
+  description: "Assessoria jurídica estratégica com foco em segurança e resultado em Mossoró/RN. Atendimento humanizado, transparência e atuação técnica para proteger seus interesses.",
+  keywords: ["advocacia", "advogado", "direito", "jurídico", "Mossoró", "RN", "Rio Grande do Norte", "assessoria jurídica", "advogado em mossoró"],
+  authors: [{ name: "Arthur Ybson", url: "https://arthurybson.adv.br" }],
+  creator: "Arthur Ybson",
+  publisher: "Arthur Ybson Advocacia",
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title: "Arthur Ybson | Assessoria Jurídica Estratégica",
+    description: "Assessoria jurídica estratégica com foco em segurança e resultado em Mossoró/RN.",
+    url: "https://arthurybson.adv.br",
+    siteName: "Arthur Ybson Advocacia",
+    images: [
+      {
+        url: "/images/hero.jpeg",
+        width: 1200,
+        height: 630,
+        alt: "Arthur Ybson - Assessoria Jurídica Estratégica",
+      },
+    ],
+    locale: "pt_BR",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Arthur Ybson | Assessoria Jurídica Estratégica",
+    description: "Assessoria jurídica estratégica com foco em segurança e resultado em Mossoró/RN.",
+    images: ["/images/hero.jpeg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
 };
 
 
